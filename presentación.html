@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="styles.css">
+<body> 
+    <h2>Generador de Alias</h2>
+    <div>
+        <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+        <br><br>
+        <input type="text" id="apellido" placeholder="Ingresa tu apellido">
+        <br><br>
+        <button onclick="showAlias()">Generar Alias</button>
+        <p id="resultado"></p>
+    </div>
+
+    <h2>Todos los Alias:</h2>
+    <div id="listaBD"></div>
+
+<script src="datos.js"></script>
+<script src="logica.js"></script>
+</body>
+</html>
